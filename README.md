@@ -1,4 +1,4 @@
-Movie Recommendation System built with Python.
+Movie Recommendation System built with Java.
 
 Features:
 - User similarity comparison
